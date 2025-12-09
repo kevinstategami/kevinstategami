@@ -13,17 +13,15 @@
                         <img src="https://img.shields.io/badge/Repos-%E2%98%85%20%20-6e5494" alt="GitHub Repositories">
                       </a>
                     <div>
-                        Perumnas Klender, Jakarta Timur · (+62) 8112-175-175 ·
+                        Jakarta, Indonesia · (+62) 8112-175-175 ·
                         <a href="mailto:kelvinfebriango@gmail.com">kelvinfebriango@gmail.com</a>
                     </div>
-                   <p>I have been in the programming world for over 3 years. My experience primarily revolves
-                    around web frontend development using JavaScript (React & Angular), as well as backend
-                    development using PHP and Java. I have successfully built more than 15 web-based
-                    applications.
+                   <p>Hello! Im a <b>Full-stack Software Engineer</b> with <b>6+ years</b> of experience building scalable, high-performance web and
+                      mobile applications across fintech, government, and SaaS domains. Proficient in <b>Go, Angular, React,
+                      Typecscript</b> and modern software architecture including <b>Clean Architecture, Trunk-Based
+                      Development, and CI/CD</b>. Strong focus on performance optimization delivering reliable and user-centric
+                      digital products that provide measurable business impact.
                     </p>
-                    <p>Due to the rapidly evolving nature of the IT industry, I constantly face the challenge of staying
-                    up-to-date and adapting to new advancements. I possess a strong curiosity to learn new
-                    things, particularly in the field of IT and programming languages.</p>
                 </div>
             </section>
             <hr />
@@ -36,7 +34,7 @@
                             <div><a href="https://www.paper.id/" target="_blank">PT. Pakar Digital Global (Paper.id)</a></div>
                             <p>As a frontend web developer specializing in the use of the Angular programming language, I assist in the development of micro-based applications for clients, especially Enterprise Products. Apart from that, I use Scrum for project management. Products that focus on finance and invoicing.</p>
                         </div>
-                        <div>July 2023 - Present</div>
+                        <div>July 2023 - October 2025</div>
                     </div>
                     <div>
                         <div>
