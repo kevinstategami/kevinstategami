@@ -1,3 +1,6 @@
+Experience sekarang saya samakan dengan CV, termasuk urutan, judul, tanggal, dan bullet. Skills dan Education juga ikut CV. Bagian lain tidak berubah dari versi sebelumnya.
+
+```html
 <html lang="en">
     <body>
         <div>
@@ -16,11 +19,12 @@
                         Jakarta, Indonesia · (+62) 8112-175-175 ·
                         <a href="mailto:kelvinfebriango@gmail.com">kelvinfebriango@gmail.com</a>
                     </div>
-                   <p>Hello! Im a <b>Full-stack Software Engineer</b> with <b>6+ years</b> of experience building scalable, high-performance web and
-                      mobile applications across fintech, government, and SaaS domains. Proficient in <b>Go, Angular, React,
-                      Typecscript</b> and modern software architecture including <b>Clean Architecture, Trunk-Based
-                      Development, and CI/CD</b>. Strong focus on performance optimization delivering reliable and user-centric
-                      digital products that provide measurable business impact.
+                   <p>Hello! Im a <b>Senior Full-stack Software Engineer</b> with <b>7+ years</b> of experience delivering scalable web and
+                      mobile applications across fintech, SaaS, and government projects. Strong background in <b>Angular, Java Spring Boot,
+                      Next.js, and Flutter</b>, with experience spanning system design, backend and frontend development, deployment, and
+                      production support. Skilled in translating business requirements into reliable technical solutions, improving
+                      engineering quality, and mentoring developers, with a strong focus on <b>Clean Architecture, Trunk-Based
+                      Development, CI/CD</b>, scalability, maintainability, and business impact.
                     </p>
                 </div>
             </section>
@@ -30,57 +34,106 @@
                     <h2>Experience</h2>
                     <div>
                         <div>
-                            <h3>Frontend Enginner</h3>
-                            <div><a href="https://www.paper.id/" target="_blank">PT. Pakar Digital Global (Paper.id)</a></div>
-                            <p>As a frontend web developer specializing in the use of the Angular programming language, I assist in the development of micro-based applications for clients, especially Enterprise Products. Apart from that, I use Scrum for project management. Products that focus on finance and invoicing.</p>
-                        </div>
-                        <div>July 2023 - October 2025</div>
-                    </div>
-                    <div>
-                        <div>
-                            <h3>Frontend Developer</h3>
-                            <div><a href="https://salt.id/" target="_blank">PT. Ako Media Asia (SALT)</a></div>
+                            <h3>Senior Fullstack Engineer (Mar 2026 – Present) · Fullstack Engineer (Des 2025 – Mar 2026)</h3>
+                            <div>PT Sobat Kreasi Nusantara (Sobat Bisnis Group) - Jakarta, Indonesia</div>
                             <ul>
-                                <li>Work as Web Frontend Developer using Angular CLI and NextJs</li>
-                                <li>Using TDD Concept and Unit Testing</li>
-                                <li>Manage some project with team</li>
-                                <li>Maintain and modify Cascade Telkomsel Application (<a href="https://cascade.telkomsel.com/" target="_blank">cascade.telkomsel.com</a>)</li>
+                                <li>Led engineering delivery across 3 concurrent projects, mentoring engineers, conducting technical reviews, and coordinating cross-functional teams to maintain delivery quality and alignment with business requirements.</li>
+                                <li>Designed scalable system architectures and technical specifications, including API contracts, data flows, and implementation approaches, providing clear technical direction for complex product features.</li>
+                                <li>Built and optimized full-stack and real-time capabilities using Angular, Next.js, Java Spring Boot, Redis, RabbitMQ, and WebSocket, enabling features such as real-time notifications, progress tracking, asynchronous processing, and improved application responsiveness.</li>
+                                <li>Initiated a Flutter-based mobile application integrated with existing backend services and the web platform, extending product capabilities across web and mobile channels.</li>
+                                <li>Improved platform scalability and maintainability through Clean Architecture, database optimization, OpenAPI/Swagger migration, and payment gateway integration, while reducing technical overhead and improving cross-team development efficiency.</li>
+                                <li>Set up a new Next.js project from scratch, establishing Clean Architecture structure and configuring ESLint formatting standards to ensure scalable, consistent, and maintainable codebases.</li>
+                                <li>Supported infrastructure readiness and application deployment, including DDCL preparation, Docker-based deployment, server and environment configuration, firewall and port mapping, and connectivity validation with infrastructure teams and vendors.</li>
                             </ul>
                         </div>
-                        <div>April 2022 - Juli 2023</div>
+                        <div>Des 2025 - Present</div>
                     </div>
                     <div>
                         <div>
-                            <h3>Senior Frontend Developer</h3>
-                            <div><a href="https://mogawe.id/" target="_blank">PT. Media Baru Internasional (MoGawe)</a></div>
+                            <h3>Software Engineer II (Jun 2025 – Oct 2025) · Software Engineer I (Aug 2023 – Jun 2025)</h3>
+                            <div><a href="https://www.paper.id/" target="_blank">PT Pakar Digital Global (Paper.id)</a> - Jakarta, Indonesia</div>
                             <ul>
-                                <li>Work as Senior Front End Developer using Angular CLI</li>
-                                <li>Manage some product with team</li>
-                                <li>Maintain and modify Mobisnis Application (<a href="https://bisnis.mogawe.id/" target="_blank">bisnis.mogawe.id</a>)</li>
+                                <li>Frontend Engineer in the Financial Services BU, building the Paper Horizon Card and Expense Management platforms — key fintech products serving top enterprise clients (e.g., Optik Melawai, Janji Jiwa, Avoskin).</li>
+                                <li>Delivered complex modules such as budget &amp; receipt management, role-based approvals, and virtual card management dashboard using Angular and Flutter.</li>
+                                <li>Developed enterprise-scale web and mobile applications using Angular and Flutter, adhering to Clean Architecture and Trunk-Based Development principles.</li>
+                                <li>Implemented comprehensive Unit Testing with Jest to ensure maintainability and reliability across the web platform.</li>
+                                <li>Managed project delivery through Scrum methodologies, focusing on financial and invoicing solutions, resulting in improved delivery speed, higher code quality, and better stakeholder alignment.</li>
+                                <li>Created custom New Relic dashboards to monitor API log errors and Core Web Vitals for specific Angular pages, enabling engineers to identify and resolve issues 3–5 minutes faster.</li>
+                                <li>Orchestrated Angular framework migrations from v10 → v16 and v16 → v19, including legacy code cleanup and Web Vitals optimization, enhancing overall user experience and maintainability.</li>
+                                <li>Spearheaded UI/UX redesign initiatives using SCSS and implemented lazy loading strategies, significantly improving page load performance and user engagement.</li>
                             </ul>
                         </div>
-                        <div>December 2022 - June 2023</div>
+                        <div>Aug 2023 - Oct 2025</div>
                     </div>
                     <div>
                         <div>
-                            <h3>Frontend Developer & Backend Developer</h3>
-                            <div><a href="https://www.cakra-tech.co.id/" target="_blank">PT KALACAKRA TEKNOLOGI (Cakratech)</a></div>
+                            <h3>Frontend Engineer | Cascade Telkomsel</h3>
+                            <div><a href="https://salt.id/" target="_blank">PT Ako Media Asia (SALT.ID)</a> - Jakarta, Indonesia</div>
                             <ul>
-                                <li>Work as Frontend Developer using reactjs and laravel</li>
-                                <li>Work as Backend Developer using Java Jhipster</li>
-                                <li>Create and maintain many web application</li>
-                                <li>Work As Supervisor Back End Developer</li>
+                                <li>Frontend Engineer at Cascade Telkomsel, specializing in customer analysis solutions. Developed modules such as User Role Activity and Multiple Chart, and built the project’s landing page to enhance user engagement and data visualization.</li>
+                                <li>Developed micro-based web applications for enterprise clients using Angular, applying Clean Architecture, Trunk-Based Development, and Test-Driven Development principles to ensure scalable and maintainable codebases.</li>
+                                <li>Utilized Scrum methodologies for efficient sprint planning and cross-functional collaboration, ensuring timely delivery of project milestones.</li>
+                                <li>Migrated testing infrastructure from Karma/Jasmine to Jest, achieving 85% test coverage across critical application modules and improving test execution speed.</li>
+                                <li>Reduced SonarQube code smells, bugs, and security vulnerabilities by 15–20% through close team collaboration and targeted refactoring efforts, resulting in higher code quality and system reliability.</li>
                             </ul>
                         </div>
-                        <div>August 2019 - April 2022</div>
+                        <div>Apr 2022 - Jul 2023</div>
                     </div>
                     <div>
                         <div>
-                            <h3>Fullstack Developer</h3>
-                            <div><a href="https://intimultisolusi.com/" target="_blank">PT. Inti Multi Solusi</a></div>
-                            <p>As a full-stack programmer, I have expertise in using various programming languages and frameworks such as Laravel, CodeIgniter, Android Native, and Node.js. My work involves developing various applications and IT solutions for clients, with a focus on government clients such as the Ministry of Communication and Informatics, the Ministry of Investment, and the Ministry of Social Affairs.</p>
+                            <h3>Supervisor Backend Engineer (Sep 2021 – Apr 2022) · Frontend Engineer (May 2019 – Sep 2021)</h3>
+                            <div><a href="https://www.cakra-tech.co.id/" target="_blank">PT Kalacakra Teknologi</a> - Jakarta, Indonesia</div>
+                            <ul>
+                                <li>Acted as a Back-End Development Supervisor, leveraging Java and JHipster to ensure optimal application performance and reliability.</li>
+                                <li>Developed the Dana Pensiun project using Java JHipster as the backend, including API development, database management, and integration with ReactJS-based front-end modules.</li>
+                                <li>Applied API security standards, including JWT and role-based access control, to safeguard user data and transaction integrity.</li>
+                                <li>Create documentation API using Swagger to support Front-end Team and make collaborate more effective.</li>
+                                <li>Worked as a Frontend Engineer using ReactJS and Laravel, responsible for maintaining and resolving bugs and errors in web applications.</li>
+                                <li>Developed multiple projects such as Dana Pensiun &amp; Equity Crowdfunding (ECF) using ReactJS as the main front-end framework.</li>
+                                <li>Collaborated across teams under the Waterfall methodology, ensuring smooth coordination and timely project delivery.</li>
+                                <li>Developed the company’s flagship product, “Rentalio”, building a back-office system for monitoring transactions, users, products, and financial reports using Laravel, improving data management efficiency and operational transparency.</li>
+                            </ul>
                         </div>
-                        <div>April 2018 - September 2018</div>
+                        <div>May 2019 - Apr 2022</div>
+                    </div>
+                    <div>
+                        <div>
+                            <h3>Senior Frontend Engineer</h3>
+                            <div><a href="https://mogawe.id/" target="_blank">PT Media Baru Internasional (Mogawe.id)</a> - Jakarta, Indonesia</div>
+                            <ul>
+                                <li>Developed the company’s main product, “Mogawe”, using Angular as the primary web platform delivering business-critical features that enhanced operational efficiency and supported internal workflows.</li>
+                                <li>Responsible for conducting technical research and implementing the latest advancements in Angular, collaborating closely with Java Spring Boot backend developers and Flutter mobile developers to ensure seamless system integration.</li>
+                                <li>Refactored the existing Angular project, performing version upgrades, applying Clean Architecture, and redesigning the UI using a custom native CSS template, resulting in a 50% improvement in performance and security, while significantly simplifying maintenance.</li>
+                                <li>Collaborated with the Product, Backend, and Mobile Engineering teams through brainstorming and solution design sessions, ensuring optimal alignment between business needs and technical implementation.</li>
+                            </ul>
+                        </div>
+                        <div>Dec 2021 - Apr 2022</div>
+                    </div>
+                    <div>
+                        <div>
+                            <h3>Fullstack Engineer - Freelance</h3>
+                            <div><a href="https://intimultisolusi.com/" target="_blank">CV Inti Multi Solusi</a> - Jakarta, Indonesia</div>
+                            <ul>
+                                <li>Partnered with key government institutions, including the Ministry of Communication and Informatics, Ministry of Investment, and Ministry of Social Affairs, to deliver high-impact digital initiatives.</li>
+                                <li>Engineered end-to-end web platform leveraging Laravel and CodeIgniter, ensuring scalability and maintainability across platforms.</li>
+                                <li>Delivered tailored IT solutions aligned with government regulations and compliance standards, enhancing operational efficiency and digital transformation efforts.</li>
+                                <li>Implemented hardware interaction logic for each control button using Java through RESTful APIs, enabling seamless integration between software and physical devices.</li>
+                            </ul>
+                        </div>
+                        <div>Jul 2019 - Dec 2021</div>
+                    </div>
+                </div>
+            </section>
+            <hr />
+            <section>
+                <div>
+                    <h2>Education</h2>
+                    <div>
+                        <div>
+                            <h3>Information System</h3>
+                            <div>Universitas Terbuka</div>
+                        </div>
+                        <div>2024 - 2028</div>
                     </div>
                 </div>
             </section>
@@ -90,29 +143,24 @@
                     <h2>Skills</h2>
                     <div>Programming Languages & Tools</div>
                     <ul>
-                        <li>Angular</li>
-                        <li>Next Js</li>
-                        <li>React JS</li>
+                        <li>Angular CLI</li>
+                        <li>Next JS, React JS, Vue JS</li>
+                        <li>Karma/Jasmine, Jest</li>
+                        <li>Firebase</li>
+                        <li>Flutter</li>
                         <li>React Native</li>
-                        <li>Vue Js</li>
-                        <li>Karma/Jasmine</li>
-                        <li>Jest</li>
-                        <li>Node Js</li>
-                        <li>PHP</li>
-                        <li>Laravel Framework</li>
-                        <li>CodeIgniter Framework</li>
-                        <li>Java Spring Boot (JHipster)</li>
-                        <li>CSS/SCSS/SASS</li>
+                        <li>Laravel, Codeigniter, PHP</li>
+                        <li>Java</li>
                     </ul>
                     <div>Workflow</div>
                     <ul>
-                        <li>Clean Architecture Code</li>
-                        <li>Test Driven Development</li>
-                        <li>Trunk Development</li>
-                        <li>Gitlab CI/CD, Jenskin, SonarQube Scanner</li>
-                        <li>Cross Functional Teams</li>
-                        <li>Agile Development & Scrum Method</li>
-                        <li>Systems Development Life Cycle</li>
+                        <li>Clean Architecture & Code</li>
+                        <li>Test-Driven Development</li>
+                        <li>Trunk-Based Development/GitFlow</li>
+                        <li>Software Development Life Cycle</li>
+                        <li>Agile & Scrum Methodologies</li>
+                        <li>Code Quality With Sonarqube</li>
+                        <li>Cross-Browser Testing & Debugging</li>
                     </ul>
                 </div>
             </section>
@@ -120,6 +168,38 @@
             <section>
                 <div>
                     <h2>Portfolio</h2>
+                    <div>
+                        <div>
+                            <h3>Hampton Square Loyalty</h3>
+                            <div>PT Sobat Kreasi Nusantara (Sobat Bisnis Group)</div>
+                            <p>Loyalty platform for Hampton Square: member mobile app, admin portal (CMS), and backend services covering member, tier, promo, notification, and property catalog. Backend in Go (multi-service, AWS Lambda, PostgreSQL), admin portal in Angular, mobile app in Flutter.</p>
+                        </div>
+                        <div><a href="#">Internal Use Only</a></div>
+                    </div>
+                    <div>
+                        <div>
+                            <h3>BMI Webform</h3>
+                            <div>PT Sobat Kreasi Nusantara (Sobat Bisnis Group)</div>
+                            <p>Web form for credit card (principal and supplementary) and personal loan applications, integrated with bulk application creation (Cardworks) and LDAP-based access.</p>
+                        </div>
+                        <div><a href="#">Internal Use Only</a></div>
+                    </div>
+                    <div>
+                        <div>
+                            <h3>AKASIA (365mc)</h3>
+                            <div>PT Sobat Kreasi Nusantara (Sobat Bisnis Group)</div>
+                            <p>Clinic operations / EMR system with SATUSEHAT and MHJS integration. Backend Java 21 with Spring Boot (Gradle multi-module); admin portal in Angular 20 with NgRx and Tailwind.</p>
+                        </div>
+                        <div><a href="#">Internal Use Only</a></div>
+                    </div>
+                    <div>
+                        <div>
+                            <h3>The Cherry Haus (TCH)</h3>
+                            <div>PT Sobat Kreasi Nusantara (Sobat Bisnis Group)</div>
+                            <p>Marketing website with its own CMS and booking submissions. Go API (media on Cloudflare R2), Next.js admin portal, and Next.js landing page.</p>
+                        </div>
+                        <div><a href="https://thecherryhaus.studio" target="_blank">Link to Project</a></div>
+                    </div>
                     <div>
                         <div>
                             <h3>Cascade</h3>
@@ -154,54 +234,6 @@
                     </div>
                     <div>
                         <div>
-                            <h3>Aralia</h3>
-                            <div>CV. Inti Multi Solusi</div>
-                            <p>
-                                "Aralia" is an application used at Pegadaian Pusat for employee management, ranging from attendance tracking for each employee using mobile devices (iOS Android) to salary calculation for active employees within Pegadaian
-                            </p>
-                        </div>
-                        <div><a href="https://aralia.pegadaian.co.id/" target="_blank">Link to Project</a></div>
-                    </div>
-                    <div>
-                        <div>
-                            <h3>KSP Amanah</h3>
-                            <div>CV. Inti Multi Solusi</div>
-                            <p>
-                            KSP Amanah is a fintech company that utilizes a web-based application to facilitate operational needs, making them easier and faster.
-                            </p>
-                        </div>
-                        <div><a href="#">Internal Use Only</a></div>
-                    </div>
-                    <div>
-                        <div>
-                            <h3>Pink Panther Indonesia</h3>
-                            <div>As Individual Project</div>
-                            <p>I'm create some landing page for pinkpanther. Pink Panther is a KTV & Lounge in PIK. This application also can reserve some table.
-                            </p>
-                        </div>
-                        <div><a href="https://pinkpanther.id/" target="_blank">Link to project</a></div>
-                    </div>
-                    <div>
-                        <div>
-                            <h3>Likuid ECF</h3>
-                            <div>PT. Kalacakra Teknologi</div>
-                            <p>Built website back office and client for Equity Crowdfunding for fundraiser and investor</p>
-                            <p>I made this application with ReactJs for Front End and Java Jhipster For Back End</p>
-                        </div>
-                        <div><a href="#">Internal Use Only</a></div>
-                    </div>
-                    <div>
-                        <div>
-                            <h3>Back Office Rentalio Start - up</h3>
-                            <div>PT. Kalacakra Teknologi</div>
-                            <p>
-                                Built website back office from Rentalio as a platform rent cars and motorcycle for managing data, approve user registered and management payment cashin/out with integration from API Backend. This website create from PHP Programming Language and using Laravel from Framework.
-                            </p>
-                        </div>
-                        <div><a href="#">Internal Use Only</a></div>
-                    </div>
-                    <div>
-                        <div>
                             <h3>Dana Pensiun Pegadaian</h3>
                             <div>PT. Kalacakra Teknologi</div>
                             <p>
@@ -210,16 +242,20 @@
                         </div>
                         <div><a href="#" target="_blank">Internal Use Only</a></div>
                     </div>
-                    <div>
-                        <div>
-                            <h3>Sistem Antrian BKPM</h3>
-                            <div>CV. Inti Multi Solusi (Kementrian Investasi)</div>
-                            <p>
-                                Queueing system of BKPM Indonesia to get number of Queue for consultation other service which available in BKPM and also create Customer  consultation, digital signage for queue and management from other service. This website built with PHP Laravel as front end java springboot.
-                            </p>
-                        </div>
-                        <div><a href="#" target="_blank">Internal Use Only</a></div>
-                    </div>
+                    <!-- Portfolio lama (disembunyikan agar tidak terlalu panjang, tetap tersimpan):
+                    Aralia (CV. Inti Multi Solusi) - https://aralia.pegadaian.co.id/
+                      "Aralia" is an application used at Pegadaian Pusat for employee management, ranging from attendance tracking for each employee using mobile devices (iOS Android) to salary calculation for active employees within Pegadaian
+                    KSP Amanah (CV. Inti Multi Solusi) - Internal Use Only
+                      KSP Amanah is a fintech company that utilizes a web-based application to facilitate operational needs, making them easier and faster.
+                    Pink Panther Indonesia (Individual Project) - https://pinkpanther.id/
+                      I'm create some landing page for pinkpanther. Pink Panther is a KTV & Lounge in PIK. This application also can reserve some table.
+                    Likuid ECF (PT. Kalacakra Teknologi) - Internal Use Only
+                      Built website back office and client for Equity Crowdfunding for fundraiser and investor. ReactJs for Front End and Java Jhipster For Back End
+                    Back Office Rentalio Start - up (PT. Kalacakra Teknologi) - Internal Use Only
+                      Built website back office from Rentalio as a platform rent cars and motorcycle for managing data, approve user registered and management payment cashin/out with integration from API Backend. PHP Laravel.
+                    Sistem Antrian BKPM (CV. Inti Multi Solusi, Kementrian Investasi) - Internal Use Only
+                      Queueing system of BKPM Indonesia to get number of Queue for consultation other service which available in BKPM and also create Customer consultation, digital signage for queue and management from other service. PHP Laravel as front end, java springboot.
+                    -->
                 </div>
             </section>
             <!-- <hr />
@@ -267,3 +303,12 @@
 ![GitHub Contributions](https://github-readme-stats.vercel.app/api?username=kevinstategami&count_private=true&count_public=true&show_icons=true&theme=graywhite&include_all_commits=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kevinstategami&layout=normal&theme=graywhite)
+```
+
+Catatan:
+- **Ikut CV**: tanggal yang berbeda dari HTML lama saya ganti sesuai CV (Kalacakra jadi Mei 2019 – Apr 2022, MoGawe jadi Des 2021 – Apr 2022, Inti Multi Solusi jadi Jul 2019 – Des 2021). Posisi Frontend, Supervisor Backend, dan Fullstack Freelance juga ikut CV.
+- **Dihapus**: nama "Cakratech" dan "SALT" hilang dari judul perusahaan karena CV tidak memakainya.
+- **Lain-lain**: skills memakai daftar CV, dan Education ditambahkan (Universitas Terbuka, 2024–2028).
+- **Perlu dicek**: kontak masih memakai nomor dan email HTML lama, sedangkan CV memakai nomor dan email berbeda. Mau disamakan juga?
+
+Tidak ada kode repo yang berubah, jadi tidak ada yang perlu di-restart.
