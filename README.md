@@ -1,6 +1,3 @@
-Experience sekarang saya samakan dengan CV, termasuk urutan, judul, tanggal, dan bullet. Skills dan Education juga ikut CV. Bagian lain tidak berubah dari versi sebelumnya.
-
-```html
 <html lang="en">
     <body>
         <div>
@@ -303,12 +300,3 @@ Experience sekarang saya samakan dengan CV, termasuk urutan, judul, tanggal, dan
 ![GitHub Contributions](https://github-readme-stats.vercel.app/api?username=kevinstategami&count_private=true&count_public=true&show_icons=true&theme=graywhite&include_all_commits=true)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kevinstategami&layout=normal&theme=graywhite)
-```
-
-Catatan:
-- **Ikut CV**: tanggal yang berbeda dari HTML lama saya ganti sesuai CV (Kalacakra jadi Mei 2019 – Apr 2022, MoGawe jadi Des 2021 – Apr 2022, Inti Multi Solusi jadi Jul 2019 – Des 2021). Posisi Frontend, Supervisor Backend, dan Fullstack Freelance juga ikut CV.
-- **Dihapus**: nama "Cakratech" dan "SALT" hilang dari judul perusahaan karena CV tidak memakainya.
-- **Lain-lain**: skills memakai daftar CV, dan Education ditambahkan (Universitas Terbuka, 2024–2028).
-- **Perlu dicek**: kontak masih memakai nomor dan email HTML lama, sedangkan CV memakai nomor dan email berbeda. Mau disamakan juga?
-
-Tidak ada kode repo yang berubah, jadi tidak ada yang perlu di-restart.
